@@ -1,0 +1,962 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+    line-height: 1.5;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 16px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.navbar-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1e6f5c;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 500;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #1e6f5c;
+}
+
+.btn-auth {
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    font-size: 13px;
+}
+
+.btn-login {
+    background: transparent;
+    color: #1e6f5c;
+    border: 1.5px solid #1e6f5c;
+}
+
+.btn-login:hover {
+    background: #1e6f5c;
+    color: white;
+}
+
+.btn-register {
+    background: #1e6f5c;
+    color: white;
+}
+
+.btn-register:hover {
+    background: #155a4a;
+}
+
+.btn-warning {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.btn-warning:hover {
+    background: #d97706;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #0f2b3d, #1e6f5c);
+    padding: 50px 0 70px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+
+.hero h1 span {
+    color: #f5a623;
+}
+
+.hero p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Search Card */
+.search-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-top: -30px;
+}
+
+.search-form {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.search-group {
+    flex: 1;
+    min-width: 140px;
+}
+
+.search-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.search-group input,
+.search-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.btn-search {
+    background: #1e6f5c;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 22px;
+    font-weight: 600;
+}
+
+.btn-search:hover {
+    background: #155a4a;
+}
+
+/* Main Content */
+.main-content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Filter Chips */
+.filter-chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.chip {
+    padding: 6px 16px;
+    border-radius: 30px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.chip:hover,
+.chip.active {
+    background: #1e6f5c;
+    color: white;
+    border-color: #1e6f5c;
+}
+
+/* Hotel Grid */
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.hotel-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.hotel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.hotel-image {
+    height: 180px;
+    background: linear-gradient(135deg, #0f2b3d, #1e6f5c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    position: relative;
+}
+
+.hotel-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(0,0,0,0.6);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    color: white;
+}
+
+.hotel-price-tag {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0,0,0,0.7);
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.hotel-info {
+    padding: 16px;
+}
+
+.hotel-name {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.hotel-location {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.rating-score {
+    background: #10b981;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #eef2f6;
+}
+
+.price-amount {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1e6f5c;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-container {
+    background: white;
+    border-radius: 24px;
+    max-width: 700px;
+    width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #eef2f6;
+    position: sticky;
+    top: 0;
+    background: white;
+}
+
+.modal-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.modal-close {
+    font-size: 26px;
+    cursor: pointer;
+    color: #94a3b8;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+/* Room Options */
+.room-option {
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.room-option:hover {
+    border-color: #1e6f5c;
+}
+
+.room-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1e6f5c;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn-submit {
+    background: #1e6f5c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #155a4a;
+}
+
+/* Status Badge */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-confirmed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Admin Panel */
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1e6f5c;
+}
+
+.admin-card {
+    background: white;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Auth Modal */
+.auth-modal .modal-container {
+    max-width: 400px;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eef2f6;
+}
+
+.auth-tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: #94a3b8;
+}
+
+.auth-tab.active {
+    color: #1e6f5c;
+    border-bottom: 2px solid #1e6f5c;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.team-avatar {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.team-name {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.team-role {
+    color: #1e6f5c;
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.team-nim {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.team-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.btn-team-edit {
+    background: #f59e0b;
+    color: white;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-team-delete {
+    background: #dc2626;
+    color: white;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+/* ========== STAR RATING UNTUK REVIEW ========== */
+.star-rating {
+    display: flex;
+    gap: 8px;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.star-rating .star {
+    color: #ccc;
+    transition: color 0.2s;
+}
+
+.star-rating .star:hover,
+.star-rating .star.active {
+    color: #f5a623;
+}
+
+/* ========== BUTTON REVIEW ========== */
+.btn-review {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.btn-review:hover {
+    background: #d97706;
+}
+
+/* ========== ULASAN PENGUNJUNG ========== */
+.review-section {
+    margin-top: 20px;
+    border-top: 1px solid #eef2f6;
+    padding-top: 20px;
+}
+
+.review-card {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.review-stars {
+    color: #f5a623;
+    font-size: 14px;
+}
+
+.review-comment {
+    font-size: 13px;
+    color: #444;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+.review-date {
+    font-size: 10px;
+    color: #999;
+    margin-top: 8px;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 40px;
+    z-index: 3000;
+    display: none;
+    font-size: 13px;
+}
+
+/* Footer */
+.footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+    .hotel-grid {
+        grid-template-columns: 1fr;
+    }
+    .search-group {
+        min-width: 100%;
+    }
+    .btn-search {
+        margin-top: 8px;
+        width: 100%;
+    }
+    .star-rating {
+        font-size: 24px;
+    }
+}
+
+/* ═══════════════ REALTIME CLOCK ═══════════════ */
+.realtime-clock {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+    background: #f8fafc;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+/* ═══════════════ ADMIN NAV MENU ═══════════════ */
+.admin-nav-menu {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+.btn-admin-nav {
+    background: white;
+    border: 1.5px solid #e2e8f0;
+    color: #64748b;
+    padding: 9px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+.btn-admin-nav:hover { background: #f0f2f5; }
+.btn-admin-nav.active {
+    background: #1e6f5c;
+    color: white;
+    border-color: #1e6f5c;
+}
+
+/* ═══════════════ DASHBOARD TOP ROW (stats kecil + export card) ═══════════════ */
+.dashboard-top-row {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+    align-items: start;
+}
+@media (max-width: 768px) {
+    .dashboard-top-row { grid-template-columns: 1fr; }
+}
+
+/* Stat cards kecil */
+.admin-stats-small {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.stat-card-sm {
+    background: white;
+    border-radius: 14px;
+    padding: 12px 18px;
+    min-width: 150px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+.stat-number-sm {
+    font-size: 26px;
+    font-weight: 900;
+    color: #1e6f5c;
+    line-height: 1.1;
+}
+.stat-label-sm {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+/* Export card */
+.export-card {
+    background: white;
+    border-radius: 16px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+.export-card h4 { font-size: 15px; margin-bottom: 5px; }
+.export-desc { font-size: 12px; color: #64748b; margin-bottom: 14px; }
+.export-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+.export-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.export-field label { font-size: 11px; font-weight: 600; color: #64748b; }
+.export-field select {
+    padding: 8px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 13px;
+    background: white;
+}
+.export-dash {
+    font-size: 18px;
+    color: #94a3b8;
+    padding-bottom: 6px;
+    align-self: flex-end;
+}
+.btn-export {
+    background: #1e6f5c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.btn-export:hover { background: #155a4a; }
+
+/* ═══════════════ CANCEL REQUEST (ADMIN) ═══════════════ */
+.cancel-badge {
+    display: inline-block;
+    background: #dc2626;
+    color: white;
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: 8px;
+}
+.cancel-req-card {
+    background: #fff7ed;
+    border: 1.5px solid #fed7aa;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.cancel-reason-label {
+    font-size: 11px;
+    color: #92400e;
+    background: #fef3c7;
+    padding: 2px 8px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+/* ═══════════════ BOOKING ITEM (CUSTOMER) ═══════════════ */
+.booking-item {
+    background: white;
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+.booking-info { flex: 1; font-size: 14px; line-height: 1.7; }
+.booking-right { text-align: right; flex-shrink: 0; }
+.booking-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+
+/* Status tambahan */
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* Tombol receipt */
+.btn-receipt {
+    background: #1e293b;
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+.btn-receipt:hover { background: #0f172a; }
+
+/* Tombol cancel request */
+.btn-cancel-req {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1.5px solid #fca5a5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-cancel-req:hover { background: #fecaca; }
+
+/* Tombol success (approve) */
+.btn-success {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+.btn-success:hover { background: #059669; }
+
+/* Empty state */
+.empty-state {
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
